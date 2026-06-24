@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SkillSwap.DataAccess/SkillSwap.DataAccess.csproj" />
+  <Project Path="SkillSwap.Models/SkillSwap.Models.csproj" />
+  <Project Path="SkillSwap.Services/SkillSwap.Services.csproj" />
+  <Project Path="SkillSwap.Tests/SkillSwap.Tests.csproj" />
+  <Project Path="SkillSwap.Web/SkillSwap.Web.csproj" />
+</Solution>
